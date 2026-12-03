@@ -1,3 +1,17 @@
+# 🔐 Easy WireGuard — VPN com painel web
+
+![Tecnologia](https://img.shields.io/badge/Tecnologia-WireGuard-blue) ![Integração](https://img.shields.io/badge/Integra%C3%A7%C3%A3o-Docker-green) ![Resumo](https://img.shields.io/badge/Resumo-PT--BR-yellow)
+
+## 🎯 Visão geral
+
+Script Bash para configuração de WireGuard com opções de painel web e Docker.
+
+> Apresentação complementar em português. A documentação original, seus créditos e referências estão preservados abaixo. Os procedimentos de instalação não foram revalidados nesta revisão documental.
+
+---
+
+## 📚 Documentação original
+
 
 # Easy WireGuard
 
